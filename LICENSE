@@ -1,0 +1,20 @@
+GNU GENERAL PUBLIC LICENSE
+Version 2, June 1991
+
+Copyright (C) 1989, 1991 Free Software Foundation, Inc.
+51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA
+
+Everyone is permitted to copy and distribute verbatim copies
+of this license document, but changing it is not allowed.
+
+This project is licensed under the GNU General Public License v2.0 (GPL-2.0)
+for compatibility with upstream mpv, mpv.net, and mpv-subtitle-lines.
+
+Full license text: https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt
+
+Upstream Attributions:
+- mpv (https://github.com/mpv-player/mpv) — GPL-2.0-or-later / LGPL-2.1-or-later
+- mpv.net (https://github.com/mpvnet-player/mpv.net) — GPL-2.0
+- mpv-subtitle-lines (https://github.com/christoph-heinrich/mpv-subtitle-lines) — GPL-2.0
+- uosc (https://github.com/tomasklaen/uosc) — LGPL-2.1-or-later (external runtime dependency)
+- AnkiConnect (https://github.com/FooSoft/anki-connect) — GPL-3.0 (external Anki add-on via HTTP IPC)
